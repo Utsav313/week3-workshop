@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "34c8",
+      "title": "lala land",
+      "year": 2016,
+      "genre": "musical romatic comedy drama"
+    },
+    {
+      "id": "9684",
+      "title": "Stranger things",
+      "genre": "science fiction",
+      "year": 2025
+    },
+    {
+      "id": "bab8",
+      "title": "Breaking bad",
+      "year": 2016,
+      "genre": "science fiction"
+    }
+  ]
+}
